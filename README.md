@@ -1,9 +1,17 @@
-Uma lista de tarefa.
+# 📝 Lista de tarefa 
 
-Adiciona uma tarefa a lista.
+Projeto simples de uma lista de tarefa, desenvolvida com HTML, CSS, JavaScript.
 
-Feito com a linguagem de programação JavaScript.
+O usuário adiciona o que quiser a essa lista.
 
- Esse projeto é apenas para estudos.
- 
- Por isso está programado em português.
+## ✨ Funcionalidades
+
+- Lista de tarefas
+- Usuário adiciona a essa lista
+
+## 🛠️ Tecnologias utilizadas
+- HTML
+- CSS
+- JavaScript
+
+

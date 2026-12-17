@@ -1,15 +1,15 @@
-# 📝 Lista de tarefa 
+# 📝 To-Do List  
 
-Projeto simples de uma lista de tarefa, desenvolvida com HTML, CSS, JavaScript.
+A simple to-do list project developed using HTML, CSS, and JavaScript.
 
-O usuário adiciona o que quiser a essa lista.
+Users can add any tasks they want to this list.
 
-## ✨ Funcionalidades
+## ✨ Features
 
-- Lista de tarefas
-- Usuário adiciona a essa lista
+- Task list
+- Users can add tasks to the list
 
-## 🛠️ Tecnologias utilizadas
+## 🛠️ Technologies Used
 - HTML
 - CSS
 - JavaScript
